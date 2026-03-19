@@ -10,3 +10,5 @@
 uv init --app services/user_service  
 ###  Add FastAPI to the workspace
 uv add "fastapi[standard]" --package user_service  
+###  Run the app
+uv run --package user_service fastapi dev services/user_service/main.py --port 8001
