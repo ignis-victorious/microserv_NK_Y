@@ -1,0 +1,12 @@
+
+## Freely adapted for educational puprposes from:
+[Day 1: Microservices Architecture: Why You Should Care. Nehemiah Kamolu](https://www.youtube.com/watch?v=kAgAb_0fNQM&list=PLdtwawCR2QjlCvbu2WJ-8EiJNHmJuprvT&index=2)  
+[Day 2: Build a professional microservices workspace. Nehemiah Kamolu](https://www.youtube.com/watch?v=rUkLtIwqPFk&list=PLdtwawCR2QjlCvbu2WJ-8EiJNHmJuprvT&index=3)  
+
+
+
+##  Commands:
+###  Create first microservice workspace
+uv init --app services/user_service  
+###  Add FastAPI to the workspace
+uv add "fastapi[standard]" --package user_service  
